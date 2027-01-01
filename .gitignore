@@ -86,7 +86,7 @@ celerybeat-schedule
 .env
 .venv
 env/
-venv/
+venv*/
 ENV/
 env.bak/
 venv.bak/
@@ -107,3 +107,4 @@ venv.bak/
 # PyWebAuthn
 py_webauthn.env
 webauthn.db
+.DS_Store
